@@ -1,7 +1,7 @@
 .contact{
     padding: 5rem 7% 1.4rem;
     min-height: 100vh;
-    background-image: -moz-linear-gradient(to right,rgb(0, 204, 255), white);
+    background: linear-gradient(135deg, #0a0e27 0%, #151d3d 100%);
     box-shadow: inset 5px 5px 12px, white, 5px 5px 12px rgba(0, 0, 0, 0.16);
 }
 .kontak{

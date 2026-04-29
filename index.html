@@ -3,7 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Project Kalkulus</title>
+    <meta name="description" content="Project Kalkulus - Aplikasi web untuk menampilkan grafik fungsi kubik dengan kalkulator dan materi pembelajaran.">
+    <meta name="keywords" content="kalkulus, fungsi kubik, grafik, kalkulator, materi">
+    <meta name="author" content="Akbar Hidayatullah, Nabil Muflih Wardana, Kevin Ibrahimovic">
+    <title>Project Kalkulus - Grafik Fungsi Kubik</title>
     <link rel="stylesheet" href="style.css">
     <!--Font Awesome-->
     <script src="https://kit.fontawesome.com/817f72ffce.js" crossorigin="anonymous"></script>
@@ -37,19 +40,20 @@
     <!-- section Home -->
     <section class="isi-home" id="home">
         <main class="awalan">
-            <h1>Selamat Datang Di Project<span>Kalkulus.</span> Kami</h1><br>
+            <h1>Selamat Datang Di Project<span>Kalkulus.</span> Kami</h1>
             <p>Kita Membuat kalkulator biasa dan di web ini juga ada materi tentang <span>Fungsi Kubik.</span>
-                Anda juga bisa melihat - lihat ada apa saja di Web ini. Terimakasih </p><br>
-                <a href="#materi" class="materi" >Materi</a><br>
-                <a href="#kalkulator" class="kalkulator" >Kalkulator</a><br>
-                
+                Anda juga bisa melihat - lihat ada apa saja di Web ini. Terimakasih</p>
+            <div class="button-container">
+                <a href="#materi" class="materi">📚 Materi</a>
+                <a href="#kalkulator" class="kalkulator">🧮 Kalkulator</a>
+            </div>
         </main>
     </section>
     <!-- section Home -->
     
     <!-- Profile Start-->
     <section id="profile" class="profile">
-        <link rel="stylesheet" href="Profile CSS\style.css">
+        <link rel="stylesheet" href="Profile CSS/style.css">
         <h2 class="gerak" data-aos="zoom-in-up" data-aos-duration="2000" >Profile <span>Kami</span></h2>
        <!-- Profile Akbar -->
         <div class="profile-akbar" data-aos="fade-right" data-aos-duration="2000" 
@@ -95,11 +99,12 @@
             <div class="gambar-kevin">
                 <img src="kevin buled.png" alt="kecin" width="200px">
             </div>
-            <div class="isi-kevin"></div>
-            <h3>Kevin Ibrahimovic</h3>
+            <div class="isi-kevin">
+                <h3>Kevin Ibrahimovic</h3>
                 <p>Mahasiswa Informatika Universitas Siliwangi</p>
                 <p>NPM 237006073</p>
-                <P>" 1 Tidak Cukup "</P>
+                <p>" 1 Tidak Cukup "</p>
+            </div>
             <div class="logo-kevin">
                 <a href="https://instagram.com/kvin.ibra?igshid=MmVlMjlkMTBhMg==" class="ig-kevin"><i class="fa-brands fa-instagram"></i></a>
                 <a href="https://www.facebook.com/kevin.ibrahim.752?mibextid=ZbWKwL" class="fb-kevin"><i class="fa-brands fa-facebook"></i></a>
@@ -109,54 +114,62 @@
     <!-- Profile End -->
      <!-- Materi Isi -->
      <section class="isi-materi" id="materi">
-        <main class="awalan-materi">
-            <link rel="stylesheet" href="materi css\style.css">
-          <img class="gif" src="Mathematics.gif" alt="gif" width="400px">
-            <h1>Materi Fungsi Kubik</h1><br>
-            <h2>Pengertian Fungsi Kubik</h2>
-            <p>Fungsi kubik adalah fungsi polinomial berderajat 3 dan berbentuk <br><code>f(x) = ax^3 + bx^2 + cx + d, 
-                dengan a, b, c, dan d adalah bilangan real dan a ≠ 0. Fungsi kubik dasar fungsi (yang juga dikenal sebagai fungsi kubus induk) adalah f(x) = x^3 . 
-            </code>
-            </p><br>
-            <p>Karena fungsi kubik melibatkan polinomial berderajat ganjil, maka fungsi tersebut mempunyai paling sedikit satu akar real.</p>
-         <p>Misalnya, hanya ada satu bilangan real yang memenuhi <code>x^3 = 0 (yaitu x = 0)</code> sehingga fungsi kubik <code>f(x) = x^3</code></p><br>
-    
-        <div class="contoh-soal">
-        <h3>Contoh Soal</h3><br>
-        <p>f(x)=x3−2x2+3x−5<br>
-            jika x=2x=2. <br>
-            Pembahasan jawaban: <br>
-            f(2)=(2)3−2(2)2+3(2)−5 <br>
-            f(2)=8−8+6−5<br>
-            f(2)=1 <br><br>
-            Jadi, f(2)=1 <br></p>
+        <link rel="stylesheet" href="materi css/style.css">
+        <div class="awalan-materi">
+            <div>
+                <img class="gif" src="Mathematics.gif" alt="gif" width="100%">
+            </div>
+            <div class="awalan-materi-content">
+                <h1>📚 Materi Fungsi Kubik</h1>
+                <h2>Pengertian Fungsi Kubik</h2>
+                <p>Fungsi kubik adalah fungsi polinomial berderajat 3 dan berbentuk <br><code>f(x) = ax³ + bx² + cx + d</code>, dengan a, b, c, dan d adalah bilangan real dan a ≠ 0. Fungsi kubik dasar (yang juga dikenal sebagai fungsi kubus induk) adalah <code>f(x) = x³</code>.</p>
+                <p>Karena fungsi kubik melibatkan polinomial berderajat ganjil, maka fungsi tersebut mempunyai paling sedikit satu akar real.</p>
+                <p>Misalnya, hanya ada satu bilangan real yang memenuhi <code>x³ = 0</code> (yaitu x = 0) sehingga fungsi kubik <code>f(x) = x³</code>.</p>
+            
+                <div class="contoh-soal">
+                    <h3>📝 Contoh Soal</h3>
+                    <p><strong>f(x) = x³ − 2x² + 3x − 5</strong><br>
+                        jika x = 2<br>
+                        <strong>Pembahasan jawaban:</strong><br>
+                        f(2) = (2)³ − 2(2)² + 3(2) − 5<br>
+                        f(2) = 8 − 8 + 6 − 5<br>
+                        f(2) = 1<br><br>
+                        <strong>Jadi, f(2) = 1</strong>
+                    </p>
+                </div>
+            </div>
         </div>
-    </main>
-    
-        </div>
-        </main>
     </section>
     <!-- Materi End -->
 
    <!-- Kalkulator -->
     <section class="kalkulator-kubik" id="kalkulator">
-        <link rel="stylesheet" href="kalkulator.css\style.css">
-        <h1>Grafik Kubik</h1>
+        <link rel="stylesheet" href="kalkulator.css/style.css">
+        <h1>📊 Grafik Fungsi Kubik</h1>
 
+        <div class="kalkulator-form-group">
+            <div class="input-wrapper">
+                <label for="a">Koefisien a (x³):</label>
+                <input type="text" id="a" placeholder="Contoh: 1" required>
+            </div>
         
-        <label for="a">a:</label>
-        <input type="text" id="a" placeholder="Masukkan nilai a" required>
-    
-        <label for="b">b:</label>
-        <input type="text" id="b" placeholder="Masukkan nilai b" required>
-    
-        <label for="c">c:</label>
-        <input type="text" id="c" placeholder="Masukkan nilai c" required>
+            <div class="input-wrapper">
+                <label for="b">Koefisien b (x²):</label>
+                <input type="text" id="b" placeholder="Contoh: -2" required>
+            </div>
+        
+            <div class="input-wrapper">
+                <label for="c">Koefisien c (x):</label>
+                <input type="text" id="c" placeholder="Contoh: 3" required>
+            </div>
 
-        <label for="d">d:</label>
-        <input type="text" id="d" placeholder="Masukkan nilai d" required>
+            <div class="input-wrapper">
+                <label for="d">Konstanta d:</label>
+                <input type="text" id="d" placeholder="Contoh: -5" required>
+            </div>
+        </div>
     
-        <button onclick="updatePlot()">Kirim</button>
+        <button onclick="updatePlot()">🎯 Tampilkan Grafik</button>
     
         <div id="plot"></div>
     
@@ -186,16 +199,33 @@
                     y: yValues,
                     type: 'scatter',
                     mode: 'lines',
-                    name: 'Cubic Function'
+                    name: 'Cubic Function',
+                    line: {
+                        color: 'rgb(0, 150, 255)',
+                        width: 3
+                    }
                 };
     
                 var layout = {
-                    title: `Cubic Function: ${a}x^3 + ${b}x^2 + ${c}x + ${d}`,
+                    title: `Grafik Kubik: f(x) = ${a}x³ + ${b}x² + ${c}x + ${d}`,
                     xaxis: {
-                        title: 'x'
+                        title: 'x',
+                        gridcolor: 'rgba(255, 255, 255, 0.1)'
                     },
                     yaxis: {
-                        title: 'y'
+                        title: 'f(x)',
+                        gridcolor: 'rgba(255, 255, 255, 0.1)'
+                    },
+                    plot_bgcolor: 'rgba(21, 29, 61, 0.3)',
+                    paper_bgcolor: 'transparent',
+                    font: {
+                        color: 'rgb(255, 255, 255)'
+                    },
+                    margin: {
+                        l: 60,
+                        r: 40,
+                        t: 80,
+                        b: 60
                     }
                 };
     
@@ -207,22 +237,20 @@
  
 <div id="result"></div>
   <!-- About Start -->
-  <section id="about" class="about" >
-    <link rel="stylesheet" href="About Css\style.css">
-    <h2 class="judul-pertama" data-aos="zoom-in-up" data-aos-duration="2000"> About </h2>
-    <div class="paragraf-about" data-aos="flip-up" data-aos="flip-up">
-    <p>Kami menciptakan web ini dengan tujuan untuk memenuhi tugas UAS mata kuliah Kalkulus. <br>
-        Dengan fokus pada pembuatan kalkulator yang bisa menampilkan Grafik Fungsi Kubik, Materi Fungsi Kubik <br>
-        kami berkomitmen untuk menjadi sumber terpercaya bagi pengguna kami yang membutuhkan penyelesaian tentang soal Grafik Fungsi Kubik. <br> 
-        Kami yang selalu bersemangat membuat web ini agar bisa dipake oleh orang-orang. <br>Serta, 
-       kami berharap agar web ini dapat bermanfaaat bagi banyak orang </p>
+  <section id="about" class="about">
+    <link rel="stylesheet" href="About Css/style.css">
+    <h2 data-aos="zoom-in-up" data-aos-duration="2000">💡 Tentang Project Ini</h2>
+    <div class="paragraf-about" data-aos="flip-up">
+        <p>Kami menciptakan web ini dengan tujuan untuk memenuhi tugas UAS mata kuliah Kalkulus. Dengan fokus pada pembuatan kalkulator yang bisa menampilkan Grafik Fungsi Kubik dan Materi Fungsi Kubik, kami berkomitmen untuk menjadi sumber terpercaya bagi pengguna kami yang membutuhkan penyelesaian soal Grafik Fungsi Kubik.</p>
+        <p>Kami yang selalu bersemangat membuat web ini agar bisa dimanfaatkan oleh banyak orang. Dengan antusiasme tinggi, kami harap web ini dapat memberikan manfaat dan membantu Anda memahami konsep fungsi kubik dengan lebih baik.</p>
     </div>
     <div class="logo-bahasa">
-    <h2 data-aos="zoom-in-up" data-aos-duration="2000">Bahasa Yang DiGunakan</h2>
-    <a href="#" class="js" data-aos="fade-right" data-aos-duration="2000"><i class="fa-brands fa-js"></i></a>
-    <a href="#" class="html" data-aos="flip-up" data-aos-duration="2000" ><i class="fa-brands fa-html5"></i></a>
-    <a href="#" class="css" data-aos="fade-left" data-aos-duration="2000" ><i class="fa-brands fa-css3-alt"></i></a>
-</div>
+    <h2 data-aos="zoom-in-up" data-aos-duration="2000">🛠️ Teknologi yang Digunakan</h2>
+    <div style="margin-top: 2rem;">
+        <a href="#" class="tech-icon" data-aos="fade-right" data-aos-duration="2000"><i class="fa-brands fa-js"></i></a>
+        <a href="#" class="tech-icon" data-aos="flip-up" data-aos-duration="2000"><i class="fa-brands fa-html5"></i></a>
+        <a href="#" class="tech-icon" data-aos="fade-left" data-aos-duration="2000"><i class="fa-brands fa-css3-alt"></i></a>
+    </div>
 </section>
 <!-- About End -->
 
@@ -230,19 +258,19 @@
 <section id="contact" class="contact">
     <link rel="stylesheet" href="contact.css">
 
-    <form class="kontak" action=https://formsubmit.co/el/jifaxu >
-        <h2 class="h2-contact">Contact Me</h2>
+    <form class="kontak" method="POST" action="https://formsubmit.co/el/jifaxu" enctype="application/x-www-form-urlencoded">
+        <h2 class="h2-contact">📮 Hubungi Kami</h2>
         
-        <label for="nama-kamu">Nama:</label>
-        <input class="input-1" type="teks" id="nama-kamu" name="nama-kamu" required>
+        <label for="nama-kamu">Nama Lengkap:</label>
+        <input class="input-1" type="text" id="nama-kamu" name="nama-kamu" placeholder="Masukkan nama Anda" required>
 
         <label for="email">Email:</label>
-        <input class="input-2" type="email" id="email" name="email" required>
+        <input class="input-2" type="email" id="email" name="email" placeholder="Masukkan email Anda" required>
 
         <label for="pesan-kirim">Pesan:</label>
-        <textarea id="pesan-kirim" name="pesan-kirim" rows="4" required></textarea>
+        <textarea id="pesan-kirim" name="pesan-kirim" rows="4" placeholder="Tulis pesan Anda di sini..." required></textarea>
 
-        <button class="button-1" type="submit">Kirim Pesan</button>
+        <button class="button-1" type="submit">✉️ Kirim Pesan</button>
 
     </form>
 </section>
@@ -256,7 +284,7 @@
   });
 </script>
 <!-- JavaScript -->
-<script src="JS\script.js"></script>
+<script src="JS/script.js"></script>
    
 </body> 
 </html>

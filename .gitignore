@@ -1,0 +1,35 @@
+# Node modules
+node_modules/
+npm-debug.log
+package-lock.json
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS Files
+Thumbs.db
+.DS_Store
+
+# Build & Dist
+dist/
+build/
+
+# Environment
+.env
+.env.local
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Cache
+.cache/
+
+# Dependencies
+vendor/

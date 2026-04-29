@@ -1,7 +1,7 @@
 .about{
     padding: 5rem 7% 1.4rem;
     min-height: 100vh;
-    background-image: -moz-linear-gradient(to right,rgb(0, 204, 255), white);
+    background: linear-gradient(135deg, #0a0e27 0%, #151d3d 100%);
 }
 .about .judul-pertama{
     text-align: center;

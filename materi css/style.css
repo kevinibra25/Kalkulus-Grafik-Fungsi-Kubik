@@ -8,7 +8,7 @@
 }
 body{
     font-family: 'poppins', sans-serif;
-    background-color: white;
+    background: linear-gradient(135deg, #0a0e27 0%, #151d3d 100%);
     min-height: 200vh;
 }
 .isi-materi{
