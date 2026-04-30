@@ -1,0 +1,20 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+    text-decoration: none;
+}
+body{
+    font-family: 'poppins', sans-serif;
+    background: linear-gradient(135deg, #0a0e27 0%, #151d3d 100%);
+    min-height: 100vh;
+}
+.kalkulator-kubik{
+    text-align: center;
+    padding: 7rem;
+    border-style: solid;
+    min-height: 100vh;
+    
+}

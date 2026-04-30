@@ -7,7 +7,11 @@
     <meta name="keywords" content="kalkulus, fungsi kubik, grafik, kalkulator, materi">
     <meta name="author" content="Akbar Hidayatullah, Nabil Muflih Wardana, Kevin Ibrahimovic">
     <title>Project Kalkulus - Grafik Fungsi Kubik</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/contact.css">
+    <link rel="stylesheet" href="css/about.css">
+    <link rel="stylesheet" href="css/materi.css">
+    <link rel="stylesheet" href="css/kalkulator.css">
     <!--Font Awesome-->
     <script src="https://kit.fontawesome.com/817f72ffce.js" crossorigin="anonymous"></script>
     <!--Font Awesome-->
@@ -31,7 +35,7 @@
 
         <div class="navbar-atas">
             <a href="#home"><i class="fa-solid fa-house"></i> Home</a>
-            <a href="#profile"><i class="fa-solid fa-user"></i> Profile</a>
+            <a href="#statistics"><i class="fa-solid fa-chart-bar"></i> Statistics</a>
             <a href="#about"><i class="fa-solid fa-code"></i> About</a>
             <a href="#contact"><i class="fa-solid fa-phone"></i> Contact</a>
         </div>
@@ -51,73 +55,114 @@
     </section>
     <!-- section Home -->
     
-    <!-- Profile Start-->
-    <section id="profile" class="profile">
-        <link rel="stylesheet" href="Profile CSS/style.css">
-        <h2 class="gerak" data-aos="zoom-in-up" data-aos-duration="2000" >Profile <span>Kami</span></h2>
-       <!-- Profile Akbar -->
-        <div class="profile-akbar" data-aos="fade-right" data-aos-duration="2000" 
-        data-aos-delay="1400">
-            <div class="gambar-akbar">
-                <img src="akbar buled.png" alt="akbar" width="200px" >
-            </div>
-            <div class="isi-akbar">
-                <h3>Akbar Hidayatullah</h3>
-                <p>Mahasiswa Informatika Universitas Siliwangi</p>
-                <p>NPM 237006083</p>
-                <P>" P, Ngusep "</P>
-            </div>
-                <div class="logo-akbar">
-                <a href="https://instagram.com/akbarhidayatt_?utm_source=qr&igshid=MzNlNGNkZWQ4Mg%3D%3D" class="ig-akbar" ><i class="fa-brands fa-instagram"></i></a>
-                <a href="https://www.facebook.com/profile.php?id=100012726015989" class="fb-akbar"><i class="fa-brands fa-facebook"></i></a>
+    <!-- Statistics Start -->
+    <section id="statistics" class="statistics">
+        <style>
+            .statistics {
+                padding: 5rem 0;
+                background: linear-gradient(135deg, rgba(0, 150, 255, 0.1) 0%, rgba(100, 50, 200, 0.1) 100%);
+            }
             
+            .statistics h2 {
+                text-align: center;
+                font-size: 2.5rem;
+                margin-bottom: 3rem;
+                color: #fff;
+            }
+            
+            .statistics h2 span {
+                color: #0096ff;
+            }
+            
+            .stats-container {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+                gap: 2rem;
+                max-width: 1200px;
+                margin: 0 auto;
+                padding: 0 2rem;
+            }
+            
+            .stat-card {
+                background: rgba(255, 255, 255, 0.05);
+                border: 2px solid rgba(0, 150, 255, 0.3);
+                border-radius: 15px;
+                padding: 2rem;
+                text-align: center;
+                backdrop-filter: blur(10px);
+                transition: all 0.3s ease;
+            }
+            
+            .stat-card:hover {
+                transform: translateY(-10px);
+                border-color: #0096ff;
+                background: rgba(0, 150, 255, 0.1);
+            }
+            
+            .stat-card .stat-icon {
+                font-size: 3rem;
+                margin-bottom: 1rem;
+            }
+            
+            .stat-card .stat-number {
+                font-size: 2.5rem;
+                font-weight: bold;
+                color: #0096ff;
+                margin: 1rem 0;
+            }
+            
+            .stat-card .stat-label {
+                font-size: 1rem;
+                color: #ccc;
+            }
+        </style>
+        
+        <h2 data-aos="zoom-in-up" data-aos-duration="2000">📊 Statistik & <span>Infografis</span></h2>
+        
+        <div class="stats-container">
+            <div class="stat-card" data-aos="fade-up" data-aos-duration="2000">
+                <div class="stat-icon">📚</div>
+                <div class="stat-number">5+</div>
+                <div class="stat-label">Materi Pembelajaran</div>
             </div>
-        </div>
-        <!-- Profile Akbar End -->
-
-        <!-- Profile Nabil -->
-        <div class="profile-nabil" data-aos="fade-left" data-aos-duration="2000" 
-        data-aos-delay="1400">
-            <div class="gambar-nabil">
-                <img src="nabil buled.png" alt="nabil" width="200px" >
+            
+            <div class="stat-card" data-aos="fade-up" data-aos-duration="2000" data-aos-delay="200">
+                <div class="stat-icon">📊</div>
+                <div class="stat-number">∞</div>
+                <div class="stat-label">Grafik Kubik</div>
             </div>
-            <div class="isi-nabil">
-                <h3>Nabil Muflih Wardana</h3>
-                <p>Mahasiswa Informatika Universitas Siliwangi</p>
-                <p>NPM 237006077</p>
-                <P>" Cukup 1 Tidak Lebih "</P>
+            
+            <div class="stat-card" data-aos="fade-up" data-aos-duration="2000" data-aos-delay="400">
+                <div class="stat-icon">🧮</div>
+                <div class="stat-number">1</div>
+                <div class="stat-label">Kalkulator Presisi</div>
             </div>
-            <div class="logo-nabil">
-                <a href="https://instagram.com/nabilmuflih__?igshid=NzZlODBkYWE4Ng==" class="ig-nabil"><i class="fa-brands fa-instagram"></i></a>
-                <a href="https://www.facebook.com/nabil.nabilmuflihwardana?mibextid=ZbWKwL" class="fb-nabil"><i class="fa-brands fa-facebook"></i></a>
+            
+            <div class="stat-card" data-aos="fade-up" data-aos-duration="2000" data-aos-delay="600">
+                <div class="stat-icon">👥</div>
+                <div class="stat-number">3</div>
+                <div class="stat-label">Tim Developer</div>
             </div>
-        </div>
-        <!-- Profile Nabil End-->
-
-        <!-- Profile Kevin -->
-        <div class="profile-kevin" data-aos="fade-down" data-aos-duration="2000">
-            <div class="gambar-kevin">
-                <img src="kevin buled.png" alt="kecin" width="200px">
+            
+            <div class="stat-card" data-aos="fade-up" data-aos-duration="2000" data-aos-delay="800">
+                <div class="stat-icon">💻</div>
+                <div class="stat-number">3</div>
+                <div class="stat-label">Teknologi Utama</div>
             </div>
-            <div class="isi-kevin">
-                <h3>Kevin Ibrahimovic</h3>
-                <p>Mahasiswa Informatika Universitas Siliwangi</p>
-                <p>NPM 237006073</p>
-                <p>" 1 Tidak Cukup "</p>
-            </div>
-            <div class="logo-kevin">
-                <a href="https://instagram.com/kvin.ibra?igshid=MmVlMjlkMTBhMg==" class="ig-kevin"><i class="fa-brands fa-instagram"></i></a>
-                <a href="https://www.facebook.com/kevin.ibrahim.752?mibextid=ZbWKwL" class="fb-kevin"><i class="fa-brands fa-facebook"></i></a>
+            
+            <div class="stat-card" data-aos="fade-up" data-aos-duration="2000" data-aos-delay="1000">
+                <div class="stat-icon">🎯</div>
+                <div class="stat-number">100%</div>
+                <div class="stat-label">User-Friendly</div>
             </div>
         </div>
     </section>
-    <!-- Profile End -->
+    <!-- Statistics End -->
      <!-- Materi Isi -->
      <section class="isi-materi" id="materi">
-        <link rel="stylesheet" href="materi css/style.css">
         <div class="awalan-materi">
             <div>
-                <img class="gif" src="Mathematics.gif" alt="gif" width="100%">
+                <img class="gif" src="assets/Mathematics.gif" alt="gif" width="100%">
             </div>
             <div class="awalan-materi-content">
                 <h1>📚 Materi Fungsi Kubik</h1>
@@ -144,7 +189,6 @@
 
    <!-- Kalkulator -->
     <section class="kalkulator-kubik" id="kalkulator">
-        <link rel="stylesheet" href="kalkulator.css/style.css">
         <h1>📊 Grafik Fungsi Kubik</h1>
 
         <div class="kalkulator-form-group">
@@ -238,7 +282,6 @@
 <div id="result"></div>
   <!-- About Start -->
   <section id="about" class="about">
-    <link rel="stylesheet" href="About Css/style.css">
     <h2 data-aos="zoom-in-up" data-aos-duration="2000">💡 Tentang Project Ini</h2>
     <div class="paragraf-about" data-aos="flip-up">
         <p>Kami menciptakan web ini dengan tujuan untuk memenuhi tugas UAS mata kuliah Kalkulus. Dengan fokus pada pembuatan kalkulator yang bisa menampilkan Grafik Fungsi Kubik dan Materi Fungsi Kubik, kami berkomitmen untuk menjadi sumber terpercaya bagi pengguna kami yang membutuhkan penyelesaian soal Grafik Fungsi Kubik.</p>
@@ -256,7 +299,6 @@
 
 <!-- Contact Start -->
 <section id="contact" class="contact">
-    <link rel="stylesheet" href="contact.css">
 
     <form class="kontak" method="POST" action="https://formsubmit.co/el/jifaxu" enctype="application/x-www-form-urlencoded">
         <h2 class="h2-contact">📮 Hubungi Kami</h2>
