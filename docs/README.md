@@ -18,16 +18,6 @@ Project ini dibuat sebagai tugas UAS mata kuliah Kalkulus untuk demonstrasi pema
 ✅ **Contact Form** - Formulir kontak untuk feedback  
 ✅ **Smooth Animations** - Efek AOS untuk user experience yang lebih baik
 
-## 👥 Tim Developer
-
-| Nama | NPM | Social |
-|------|-----|--------|
-| **Akbar Hidayatullah** | 237006083 | [Instagram](https://instagram.com/akbarhidayatt_) \| [Facebook](https://www.facebook.com/profile.php?id=100012726015989) |
-| **Nabil Muflih Wardana** | 237006077 | [Instagram](https://instagram.com/nabilmuflih__) \| [Facebook](https://www.facebook.com/nabil.nabilmuflihwardana) |
-| **Kevin Ibrahimovic** | 237006073 | [Instagram](https://instagram.com/kvin.ibra) \| [Facebook](https://www.facebook.com/kevin.ibrahim.752) |
-
-Mahasiswa **Informatika Universitas Siliwangi**
-
 ## 🛠️ Teknologi yang Digunakan
 
 - **HTML5** - Struktur halaman
